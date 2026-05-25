@@ -21,7 +21,7 @@ export default function TaskList() {
 
   // 🔹 useMemo: solo recalcula la lista filtrada si cambia algo relevante.
   const visibleTasks = useMemo(() => {
-    console.log("🧮 Recalculando lista filtrada");
+    console.log("Recalculando lista filtrada");
     return tasks
       .filter((t) => {
         if (filter === "pending") return !t.completed;

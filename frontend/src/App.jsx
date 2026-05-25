@@ -11,10 +11,7 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>📋 Mis Tareas</h1>
-      <p className="muted">
-        Fullstack: React + Express. Context + useReducer + memo/useMemo/useCallback.
-      </p>
+      <h1> Mis Tareas</h1>
 
       <TaskForm />
       <TaskFilter />

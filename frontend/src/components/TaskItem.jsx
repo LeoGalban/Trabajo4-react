@@ -12,7 +12,7 @@ function TaskItem({ task, onToggle, onDelete }) {
   // Pequeño "log" para que veas en la consola cuándo se renderiza.
   // Si abrís la consola del navegador vas a notar que solo se imprime
   // cuando esa tarea concreta cambió. Eso es gracias a memo + useCallback.
-  console.log("🔄 Render TaskItem:", task.id);
+  console.log("Render TaskItem:", task.id);
 
   return (
     <li className={task.completed ? "done" : ""}>
